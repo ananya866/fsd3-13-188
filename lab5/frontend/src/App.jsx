@@ -1,32 +1,12 @@
-const Hello = ()=>{ 
-  return <h2> Welcome to React 19</h2>
-}
-const Book =()=>{
-  return <> 
-  <h1> Book name: Jungle book</h1>
-  <h2> price:700</h2>
-  <h3>rating:4.9</h3>
-  </>
-}
+iimport(books) Form"../data.js";
+import Book from"./Book";
 
-export default function App(){
-  return(  
+const Booklist =()=>{
+  return(
     <>
-    <h1 className="text-4xl text-center bg-gray-600 text-white my-2 p-2">
-    Hello React 
-    </h1>
-    <Hello />
-    <Book />
-    </>
-);
+    <ul>
+      {books.map((item)=>(}
+      </ul></>
+
+  )
 }
-
-
-
-
-
-
-
-
-
-   
